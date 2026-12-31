@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.5.zip",
-  "sha256": "e9e63dfde1fe2747c176a1518704ae3f3c8176bb051f6f0cc26a4553ee06621a",
-  "changelog": "- Auto-download & apply patch immediately on clicking Yes (no extra dialog)\n- Auto-swap and relaunch for locked .pyd modules\n- English-only updater UI and hardcoded GitHub manifest URL"
+  "version": "1.0.6",
+  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.6.zip",
+  "sha256": "90a4cf9ffc298266794606925fcc3f62d8c6290ae818491beaffea34a45fc217",
+  "changelog": "- Fix missing selenium.webdriver.chrome.webdriver in EXE (_internal/selenium)\n- Auto-download & apply patch immediately on clicking Yes\n- Auto-swap and relaunch for locked .pyd modules"
 }
