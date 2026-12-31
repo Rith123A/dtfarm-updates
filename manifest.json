@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.3.zip",
-  "sha256": "ebad5b05514fc111afba086e939cbecd70ce2f62c50c199d9eaca1f78ff95806",
-  "changelog": "- Hide manifest_url from version.json\n- Auto-swap and relaunch for locked .pyd updates\n- English-only updater UI"
+  "version": "1.0.4",
+  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.4.zip",
+  "sha256": "a0444f0f4a52790e28e3c8db48e8498c15fe1ee624d683e9ba347752b67116e3",
+  "changelog": "- Auto-download & apply patch immediately on clicking Yes (no extra dialog)\n- Auto-swap and relaunch for locked .pyd modules\n- English-only updater UI and hardcoded GitHub manifest URL"
 }
