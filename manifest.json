@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-   "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.1.zip",
-  "sha256": "",
-  "changelog": "- Update features\n- Bug fixes"
+  "version": "1.0.2",
+  "zip_url": "https://github.com/Rith123A/dtfarm-updates/releases/download/v1.0.2/patch_1.0.2.zip",
+  "sha256": "5be3f6eb8fd61d7c21b5a0e7f0756c3723c508ec6550fe1c37f85b0ba9a057ad",
+  "changelog": "- Auto-popup notification on startup when new version is available\n- - Removed Auto-Updater button from Settings tab"
 }
