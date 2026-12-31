@@ -1,6 +1,6 @@
 {
   "version": "1.0.2",
-  "zip_url": "https://github.com/Rith123A/dtfarm-updates/releases/download/v1.0.2/patch_1.0.2.zip",
+  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.2.zip",
   "sha256": "82de041ab22e68d3959fff36e5b992c1425e7cc4bd7e83175f26551e2e0520ce",
-  "changelog": "- Auto-popup notification on startup when new version is available\n- Removed Auto-Updater button from Settings tab"
+  "changelog": "- Auto-popup notification on startup when a new version is available\n- Auto-swap and relaunch support for locked .pyd modules\n- English-only updater UI and hardcoded GitHub manifest URL"
 }
