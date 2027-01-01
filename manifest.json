@@ -1,6 +1,6 @@
 {
   "version": "1.0.7",
   "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.7.zip",
-  "sha256": "573921c23051dd695c6081400bde92c4a424c8dccc5383874b3960df707becc9",
+  "sha256": "e694370398c74175826ae90506c8ad121cc965e3aae5c1aa6267cd7c7fac4975",
   "changelog": "- Full compiled .pyd bundle (123 core & ui modules) + selenium + user_agent.json\n- Custom frameless title bar matching active theme + Update badge\n- Footer Remaining account counter centered\n- Chrome Reg UK IP, YSH API, +Alias Mail, & atomic Stop All fixes"
 }
