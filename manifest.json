@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.7.zip",
-  "sha256": "e694370398c74175826ae90506c8ad121cc965e3aae5c1aa6267cd7c7fac4975",
-  "changelog": "- Full compiled .pyd bundle (123 core & ui modules) + selenium + user_agent.json\n- Custom frameless title bar matching active theme + Update badge\n- Footer Remaining account counter centered\n- Chrome Reg UK IP, YSH API, +Alias Mail, & atomic Stop All fixes"
+  "version": "1.0.8",
+  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.8.zip",
+  "sha256": "ee57e793e45184d986a0917f6f3c0393c3a51b05f9c8427a58a1095a08b6efa5",
+  "changelog": "- Active Between Links (click text directly to configure Active settings)\n- Import Profile File now supports Select Folder or Select Files\n- Removed View All Photos & View All Videos checkboxes\n- Full compiled .pyd bundle (123 modules) + selenium + user_agent.json"
 }
