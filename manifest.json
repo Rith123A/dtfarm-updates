@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.8.zip",
-  "sha256": "ee57e793e45184d986a0917f6f3c0393c3a51b05f9c8427a58a1095a08b6efa5",
-  "changelog": "- Active Between Links (click text directly to configure Active settings)\n- Import Profile File now supports Select Folder or Select Files\n- Removed View All Photos & View All Videos checkboxes\n- Full compiled .pyd bundle (123 modules) + selenium + user_agent.json"
+  "version": "1.0.9",
+  "zip_url": "https://raw.githubusercontent.com/Rith123A/dtfarm-updates/main/patch_1.0.9.zip",
+  "sha256": "5cd74a1151803116cf3b3969ae6c1e6ff3dd43fdbe306c6f394d3d28a50b368b",
+  "changelog": "- Smooth Active Feed/Reel scrolling & SmartPopupDismisser auto-dismiss during Active\n- Per-device numbered wallpaper selection (wallpaper/dtfarm_wallpaper/01..200.jpg)\n- Unrestricted Dev(s) and Click(s) delay inputs\n- Backup restore UID/owner fix, LAN OTG scanner deduplication & full 123 .pyd bundle"
 }
